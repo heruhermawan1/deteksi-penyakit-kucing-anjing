@@ -1,0 +1,83 @@
+name: mendeteksi_penyakit_hewan
+description: "Aplikasi deteksi penyakit eksternal pada kucing dan anjing menggunakan AI."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Icons
+  cupertino_icons: ^1.0.8
+
+  # Image Picker (Kamera & Galeri)
+  image_picker: ^1.1.2
+
+  # HTTP Client untuk API Backend (Flask/FastAPI)
+  http: ^1.2.2
+  dio: ^5.7.0
+
+  # State Management
+  provider: ^6.1.2
+
+  # Image Display & Processing
+  cached_network_image: ^3.4.1
+
+  # Lottie Animations untuk Loading
+  lottie: ^3.1.3
+
+  # Permission Handler
+  permission_handler: ^11.3.1
+
+  # Shared Preferences
+  shared_preferences: ^2.3.3
+
+  # Path Provider
+  path_provider: ^2.1.4
+  path: ^1.9.0
+
+  # Google Fonts
+  google_fonts: ^6.2.1
+
+  # Shimmer Loading Effect
+  shimmer: ^3.0.0
+
+  # Percent Indicator untuk Confidence Score
+  percent_indicator: ^4.2.3
+
+  # Flutter SVG
+  flutter_svg: ^2.0.10+1
+
+  # Intl untuk format tanggal
+  intl: ^0.19.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/icons/
+    - assets/animations/
+    - assets/models/
+
+  # Poppins font diambil dari google_fonts package secara otomatis (online).
+  # Jika ingin offline, download file .ttf ke assets/fonts/ dan uncomment blok fonts: di bawah.
+  #
+  # fonts:
+  #   - family: Poppins
+  #     fonts:
+  #       - asset: assets/fonts/Poppins-Regular.ttf
+  #       - asset: assets/fonts/Poppins-Medium.ttf
+  #         weight: 500
+  #       - asset: assets/fonts/Poppins-SemiBold.ttf
+  #         weight: 600
+  #       - asset: assets/fonts/Poppins-Bold.ttf
+  #         weight: 700
